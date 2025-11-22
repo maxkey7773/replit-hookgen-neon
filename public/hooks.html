@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Hook Generator — HookGen Pro</title>
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <div class="logo"><span class="dot"></span>HookGen Pro</div>
+      <div class="row">
+        <a class="button secondary" href="./index.html">Home</a>
+        <a class="button secondary" href="./trends.html">Trends</a>
+        <a class="button" href="./hooks.html">Hook Generator</a>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <!-- Form -->
+      <div class="card">
+        <h3 style="margin-top:0">Hook Generator</h3>
+        <p class="small">Describe your video and get scroll-stopping hooks instantly.</p>
+
+        <label class="small" style="font-weight:800">Topic / video idea</label>
+        <textarea id="topic" placeholder="e.g., How to lose fat without gym"></textarea>
+
+        <label class="small" style="font-weight:800;margin-top:10px;display:block">Audience (optional)</label>
+        <input id="audience" placeholder="e.g., busy moms / beginners"/>
+
+        <label class="small" style="font-weight:800;margin-top:10px;display:block">Hook styles</label>
+        <div class="row" id="stylePills">
+          <button class="pill active" data-value="curiosity">Curiosity</button>
+          <button class="pill" data-value="story">Storytime</button>
+          <button class="pill" data-value="shock">Shock</button>
+          <button class="pill" data-value="value">Value</button>
+          <button class="pill" data-value="relatable">Relatable</button>
+        </div>
+
+        <label class="small" style="font-weight:800;margin-top:10px;display:block">Tone</label>
+        <div class="row" id="tonePills">
+          <button class="pill active" data-value="default">default</button>
+          <button class="pill" data-value="funny">funny</button>
+          <button class="pill" data-value="serious">serious</button>
+          <button class="pill" data-value="aggressive">aggressive</button>
+          <button class="pill" data-value="aesthetic">aesthetic</button>
+        </div>
+
+        <label class="small" style="font-weight:800;margin-top:10px;display:block">Quantity</label>
+        <div class="row" id="qtyPills">
+          <button class="pill" data-value="5">5</button>
+          <button class="pill active" data-value="10">10</button>
+          <button class="pill" data-value="25">25</button>
+        </div>
+
+        <button id="generateBtn" class="button" style="margin-top:12px;width:100%">
+          Generate Hooks
+        </button>
+      </div>
+
+      <!-- Results -->
+      <div class="list">
+        <div class="card">
+          <div class="row" style="justify-content:space-between">
+            <h3 style="margin:0">Results</h3>
+            <button id="regenBtn" class="button secondary">Regenerate all</button>
+          </div>
+
+          <div id="results" class="list" style="margin-top:10px"></div>
+          <p id="emptyResults" class="small" style="margin-top:10px">
+            No hooks yet. Fill the form and click “Generate Hooks”.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top:0">Saved Hooks</h3>
+          <div id="saved" class="list"></div>
+          <p id="emptySaved" class="small">Save your favorites to reuse later.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./hooks.js"></script>
+</body>
+</html>

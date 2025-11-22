@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Trends — HookGen Pro</title>
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <div class="logo"><span class="dot"></span>HookGen Pro</div>
+      <div class="row">
+        <a class="button secondary" href="./index.html">Home</a>
+        <a class="button" href="./trends.html">Trends</a>
+        <a class="button secondary" href="./hooks.html">Hook Generator</a>
+      </div>
+    </div>
+
+    <div class="grid-2" style="grid-template-columns:260px 1fr">
+      <!-- Filters -->
+      <div class="card">
+        <h3 style="margin-top:0">Filters</h3>
+
+        <label class="small" style="font-weight:800">Platform</label>
+        <div class="row" id="platformPills">
+          <button class="pill active" data-value="TikTok">TikTok</button>
+          <button class="pill" data-value="Reels">Reels</button>
+          <button class="pill" data-value="Shorts">Shorts</button>
+        </div>
+
+        <label class="small" style="font-weight:800;margin-top:10px;display:block">Niche</label>
+        <div class="row" id="nichePills"></div>
+
+        <label class="small" style="font-weight:800;margin-top:10px;display:block">Window</label>
+        <div class="row" id="windowPills">
+          <button class="pill" data-value="6h">6h</button>
+          <button class="pill active" data-value="24h">24h</button>
+          <button class="pill" data-value="7d">7d</button>
+        </div>
+
+        <label class="small" style="font-weight:800;margin-top:10px;display:block">Sort</label>
+        <div class="row" id="sortPills">
+          <button class="pill active" data-value="score">Viral score</button>
+          <button class="pill" data-value="growth">Growth</button>
+          <button class="pill" data-value="newest">Newest</button>
+        </div>
+
+        <label class="small" style="font-weight:800;margin-top:10px;display:block">Search</label>
+        <input id="search" placeholder="Search trends..."/>
+        <button id="applyBtn" class="button secondary" style="margin-top:8px;width:100%">
+          Apply
+        </button>
+      </div>
+
+      <!-- List -->
+      <div class="list">
+        <div class="card">
+          <div class="row" style="justify-content:space-between;align-items:center">
+            <h3 style="margin:0">Rising Trends</h3>
+            <div class="badge" style="color:var(--primary)">Live updates</div>
+          </div>
+          <p class="small" id="count"></p>
+        </div>
+
+        <div id="trendList" class="list"></div>
+        <div id="emptyTrends" class="card small" style="display:none">
+          No trends match your filters yet.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./trends.js"></script>
+</body>
+</html>
